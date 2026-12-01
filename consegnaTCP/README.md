@@ -11,7 +11,7 @@ Componenti: Vergine Valerio, Sampietro Marco
 ## compilazione 
 macOS:  
 
-gcc -o server servverTCP_G8/src/server.c
+gcc -o server serverTCP_G8/src/server.c
 
 gcc -o client clientTCP_G8/src/client.c
 
@@ -24,7 +24,8 @@ Windows:
 
 gcc -o server.exe serverTCP_G8/src/server.c -lws2_32
 
-gcc -o server.exe serverTCP_G8/src/client.c -lws2_32
+gcc -o client.exe
+clientTCP_G8/src/client.c -lws2_32
 
 server.exe 28016
 

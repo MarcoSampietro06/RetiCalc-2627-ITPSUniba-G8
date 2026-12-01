@@ -1,6 +1,6 @@
 /*
  * serverTCP - Esonero Reti di Calcolatori 2026-27
- * Uso: server [porta]
+ * Uso: server [28016]
  */
 #include "protocol.h"
 
